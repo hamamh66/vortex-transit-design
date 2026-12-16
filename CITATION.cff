@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite this software when using its code or benchmarks."
+title: "Vortex Transit Design: Optimal particle tracking under partial visibility and shared timing bias"
+type: software
+authors:
+  - family-names: Hamam
+    given-names: Habib
+    affiliation: Université de Moncton
+version: "1.0.0"
+license: MIT
+date-released: 2026-12-16
+repository-code: "https://github.com/hamamh66/vortex-transit-design"

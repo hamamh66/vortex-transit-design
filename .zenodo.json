@@ -1,0 +1,9 @@
+{
+  "title": "Vortex Transit Design: Optimal particle tracking under partial visibility and shared timing bias",
+  "upload_type": "software",
+  "description": "Python notebooks, scripts and numerical benchmarks for inferring the rotation of an occluded vortex from tracer transit times. Includes steady incompressible flow calculations, Abel inversion, finite-pool track selection with shared detector latency, calibration sensitivity and an independent exact-arithmetic verification of nested optimal selections across 53,185 cases. All data are synthetic.",
+  "creators": [{"name":"Hamam, Habib","affiliation":"Université de Moncton"}],
+  "license": "MIT",
+  "version": "1.0.0",
+  "keywords": ["particle tracking","vortex identification","experimental design","transit time","flow reconstruction"]
+}
